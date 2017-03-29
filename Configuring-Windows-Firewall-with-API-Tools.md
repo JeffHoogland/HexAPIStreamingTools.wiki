@@ -10,3 +10,20 @@
 8. Make sure “Domain”, “Private”, and “Public” are checked and click “Next >”
 9. Give your new Firewall Rule a name and click “Finish”
 
+# Screenshot Tutorial
+
+![Step 1](https://raw.githubusercontent.com/JeffHoogland/HexAPIStreamingTools/master/wikiscreenshots/windowsfirewall/Firewall%201.png)
+
+![Step 2](https://raw.githubusercontent.com/JeffHoogland/HexAPIStreamingTools/master/wikiscreenshots/windowsfirewall/Firewall%202.png)
+
+![Step 3](https://raw.githubusercontent.com/JeffHoogland/HexAPIStreamingTools/master/wikiscreenshots/windowsfirewall/Firewall%203.png)
+
+![Step 4](https://raw.githubusercontent.com/JeffHoogland/HexAPIStreamingTools/master/wikiscreenshots/windowsfirewall/Firewall%204.png)
+
+![Step 5](https://raw.githubusercontent.com/JeffHoogland/HexAPIStreamingTools/master/wikiscreenshots/windowsfirewall/Firewall%205.png)
+
+![Step 6](https://raw.githubusercontent.com/JeffHoogland/HexAPIStreamingTools/master/wikiscreenshots/windowsfirewall/Firewall%206.png)
+
+![Step 7](https://raw.githubusercontent.com/JeffHoogland/HexAPIStreamingTools/master/wikiscreenshots/windowsfirewall/Firewall%207.png)
+
+![Step 8](https://raw.githubusercontent.com/JeffHoogland/HexAPIStreamingTools/master/wikiscreenshots/windowsfirewall/Firewall%208.png)
